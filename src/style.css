@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+:root {
+  --page-bg: #f4f7fb;
+  --surface: #ffffff;
+  --surface-border: rgba(24, 40, 72, 0.08);
+  --surface-soft: #edf4fb;
+  --text-main: #182848;
+  --text-soft: #4c5e80;
+  --text-muted: #6f7d98;
+  --accent: #3bc6c8;
+  --accent-strong: #16939a;
+  --accent-soft: rgba(59, 198, 200, 0.16);
+  --button-text: #ffffff;
+  --footer-bg: #dfe9f3;
+}
+
+[data-theme='dark'] {
+  --page-bg: #151f3a;
+  --surface: #202a49;
+  --surface-border: rgba(255, 255, 255, 0.06);
+  --surface-soft: #0f172c;
+  --text-main: #f2f7ff;
+  --text-soft: #c9d4ec;
+  --text-muted: #90a2c6;
+  --accent: #65e2d9;
+  --accent-strong: #2cb9b6;
+  --accent-soft: rgba(101, 226, 217, 0.14);
+  --button-text: #0f172c;
+  --footer-bg: #0b1328;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--page-bg);
+  color: var(--text-main);
+}
+
+.surface-card {
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 32px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  color: var(--button-text);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 150ms ease;
+}
+
+.primary-button:hover {
+  opacity: 0.9;
+}
+
+.secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 32px;
+  border-radius: 9999px;
+  border: 1px solid var(--surface-border);
+  background: transparent;
+  color: var(--text-main);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.input-field {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 24px;
+  border-radius: 9999px;
+  border: 1px solid transparent;
+  background: var(--surface-soft);
+  color: var(--text-main);
+  outline: none;
+}
+
+.input-field:focus {
+  border-color: var(--accent);
+}
+
+.footer-link {
+  font-size: 14px;
+  color: var(--text-soft);
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.footer-link:hover {
+  color: var(--text-main);
+}
+
+.social-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  border: 1px solid var(--surface-border);
+  color: var(--text-soft);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 150ms ease, border-color 150ms ease;
+}
+
+.social-pill:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
